@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 First off, thank you for considering contributing to the WarrantyBee Database project! Your help is greatly appreciated.
 
 This document provides some guidelines for contributing to this project. Please feel free to propose changes to this document in a pull request.
