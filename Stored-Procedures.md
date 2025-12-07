@@ -1,4 +1,3 @@
-# Stored Procedures
 
 This section provides detailed documentation for each stored procedure in the WarrantyBee database.
 
