@@ -34,4 +34,4 @@ When contributing code, please follow these guidelines:
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by the [Code of Conduct](Code-of-Conduct.md). By participating, you are expected to uphold this code. Please report unacceptable behavior.
+This project and everyone participating in it is governed by the [Code of Conduct](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Code-of-Conduct). By participating, you are expected to uphold this code. Please report unacceptable behavior.
