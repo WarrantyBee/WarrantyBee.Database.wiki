@@ -14,8 +14,8 @@ An image of the schema is also available in the repository: [`resources.png`](ht
 
 ## Developer Setup
 
-For instructions on how to set up the database for development, please take a look at the [Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/).
+For instructions on how to set up the database for development, please take a look at the [Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Developer-Setup).
 
 ## Contributing
 
-We welcome contributions to the WarrantyBee Database. Please read our [Contribution Guidelines](Contribution-Guidelines.md) before you start.
+We welcome contributions to the WarrantyBee Database. Please read our [Contribution Guidelines](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Contribution) before you start.
