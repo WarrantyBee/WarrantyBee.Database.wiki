@@ -1,22 +1,21 @@
-Welcome to the WarrantyBee Web Application wiki!
+Welcome to the WarrantyBee Database wiki!
 
-The WarrantyBee Web Application is the frontend interface for managing product warranties with ease. It provides a user-friendly experience for storing warranty information, tracking expiration dates, and receiving timely reminders.
+This database is the backbone of the WarrantyBee application. It is designed to handle user management, including authentication and authorization, and supports internationalization with tables for countries, states, currencies, timezones, and languages.
 
-This wiki provides documentation for the web application's architecture, components, services, and development processes.
+This wiki provides documentation for the database schema, tables, stored procedures, and functions.
 
-## Technology Stack
+## Database Schema
 
-The WarrantyBee Web Application is built using modern frontend technologies:
+The database schema is defined in the [`resources.dbml`](https://github.com/WarrantyBee/WarrantyBee.Database/blob/main/resources.dbml) file, which can be visualized using a tool like [dbdiagram.io](https://dbdiagram.io).
 
--   **Vue.js 3:** A progressive JavaScript framework for building user interfaces.
--   **Vite:** A next-generation frontend tooling that provides an extremely fast development experience.
--   **Pinia:** A lightweight and intuitive state management library for Vue.js.
--   **Vue Router:** Official routing library for Vue.js.
+An image of the schema is also available in the repository: [`resources.png`](https://github.com/WarrantyBee/WarrantyBee.Database/blob/main/resources.png).
+
+![Database Schema](https://github.com/WarrantyBee/WarrantyBee.Database/blob/main/resources.png)
 
 ## Developer Setup
 
-For instructions on how to set up the web application for development, please take a look at the [Developer Setup Guide](DEVELOPER_SETUP.md).
+For instructions on how to set up the database for development, please take a look at the [Developer Setup Guide](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Developer-Setup).
 
 ## Contributing
 
-We welcome contributions to the WarrantyBee Web Application. Please read our [Contribution Guidelines](CONTRIBUTING.md) before you start.
+We welcome contributions to the WarrantyBee Database. Please read our [Contribution Guidelines](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Contribution) before you start.
