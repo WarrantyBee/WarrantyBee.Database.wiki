@@ -31,9 +31,8 @@ When contributing code, please follow these guidelines:
 
 1.  Ensure any install or build dependencies are up to date and your changes pass local linting and tests.
 2.  Update the `README.md` or any other relevant documentation (like the wiki pages) with details of changes to the application interface or functionality.
-3.  Increase the version numbers in any relevant configuration files (e.g., `package.json`) to the new version that this Pull Request would represent. The versioning scheme we use is [SemVer](http://semver.org/).
-4.  Create a Pull Request with a clear title and description of your changes. Ensure all CI/CD checks pass.
-5.  You may merge the Pull Request in once you have the sign-off of two other developers, or if you do not have permission to do that, you may request the second reviewer to merge it for you.
+3.  Create a Pull Request with a clear title and description of your changes. Ensure all CI/CD checks pass.
+4.  You may merge the Pull Request in once you have the sign-off of two other developers, or if you do not have permission to do that, you may request the second reviewer to merge it for you.
 
 ## Code of Conduct
 
