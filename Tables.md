@@ -298,6 +298,8 @@ The `tblUserProfiles` table stores detailed information about users.
 | avatar_url | VARCHAR(512) | No | | The URL of the user's avatar image. |
 | user_id | BIGINT UNSIGNED | Yes | | Foreign key to the `tblUsers` table. |
 | culture_id | BIGINT UNSIGNED | Yes | 1 | Foreign key to the `tblCultures` table. |
+| created_by | BIGINT UNSIGNED | No | | Foreign key to the `tblUsers` table. |
+| updated_by | BIGINT UNSIGNED | No | | Foreign key to the `tblUsers` table. |
 
 ## Constraints
 
@@ -341,13 +343,15 @@ The `tblUsers` table is the central table for user accounts.
 | firstname | VARCHAR(128) | Yes | | The user's first name. |
 | lastname | VARCHAR(128) | Yes | | The user's last name. |
 | email | VARCHAR(255) | Yes | | The user's email address. |
-| password | VARCHAR(255) | Yes | | The user's hashed password (SHA-256). |
+| password | VARCHAR(1024) | No | | The user's hashed password. |
 | is_2fa_enabled | BOOLEAN | Yes | 0 | Indicates if two-factor authentication is enabled. |
 | login_token | VARCHAR(255) | No | | A token used for 'Remember Me' functionality. |
 | password_updated_at | TIMESTAMP | No | | The timestamp when the password was last updated. |
 | accepted_tnc | BOOLEAN | Yes | | Indicates if the user accepted the Terms and Conditions. |
-| accepted_.pp | BOOLEAN | Yes | | Indicates if the user accepted the Privacy Policy. |
+| accepted_pp | BOOLEAN | Yes | | Indicates if the user accepted the Privacy Policy. |
 | role_id | BIGINT UNSIGNED | Yes | | Foreign key to the `tblRoles` table. |
+| auth_provider | TINYINT | Yes | 1 | The authentication provider (e.g., 1 for local, 2 for Google, etc.). |
+| auth_provider_user_id | VARCHAR(1024) | No | | The user's ID from the authentication provider. |
 
 ## Constraints
 

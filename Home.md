@@ -4,6 +4,12 @@ This database is the backbone of the WarrantyBee application. It is designed to 
 
 This wiki provides documentation for the database schema, tables, stored procedures, and functions.
 
+## Table of Contents
+
+- [Tables](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Tables): Detailed documentation for each table in the database.
+- [Stored Procedures](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Stored-Procedures): Detailed documentation for each stored procedure in the database.
+- [Functions](https://github.com/WarrantyBee/WarrantyBee.Database/wiki/Functions): Detailed documentation for each function in the database.
+
 ## Database Schema
 
 The database schema is defined in the [`resources.dbml`](https://github.com/WarrantyBee/WarrantyBee.Database/blob/main/resources.dbml) file, which can be visualized using a tool like [dbdiagram.io](https://dbdiagram.io).

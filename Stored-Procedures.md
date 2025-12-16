@@ -1,4 +1,3 @@
-
 This section provides detailed documentation for each stored procedure in the WarrantyBee database.
 
 ---
@@ -27,6 +26,24 @@ Returns a result set with one row for each country. Each row contains the follow
 - `states`: A JSON array of states or provinces within the country.
 - `cultures`: A JSON array of cultures associated with the country.
 - `timezones`: A JSON array of timezones used in the country.
+
+---
+
+## `usp_ChangePassword`
+
+This stored procedure changes a user's password after verifying the old password.
+
+### Parameters
+
+| Parameter | Data Type | Description |
+|---|---|---|
+| in_user_id | BIGINT | Required. The user's unique identifier. |
+| in_old_password | VARCHAR(1024) | Required. The user's current password. |
+| in_new_password | VARCHAR(1024) | Required. The new password to set. |
+
+### Return Value
+
+Returns a result set with a `status` (0 for success, 1 for error, -1 for password mismatch) and a `message`.
 
 ---
 
@@ -211,7 +228,7 @@ On success, it returns the `inserted_id` of the new user. On failure, it returns
 
 ## `usp_ResetPassword`
 
-This stored procedure resets a user's password.
+This stored procedure resets a user's password. It also stores the old password in `tblPasswordLogs`. A user can reset password once in 10 minutes.
 
 ### Parameters
 
@@ -262,6 +279,25 @@ Returns the `id` of the newly inserted OTP and a success `message`.
 
 ---
 
+## `usp_UpdateUser`
+
+This stored procedure updates a user's basic information, such as first name, last name, and email. It functions as a PATCH operation, only updating the fields for which non-NULL values are provided.
+
+### Parameters
+
+| Parameter | Data Type | Description |
+|---|---|---|
+| in_user_id | BIGINT | Required. The user's unique identifier. |
+| in_firstname | VARCHAR(128) | Optional. The user's new first name. |
+| in_lastname | VARCHAR(128) | Optional. The user's new last name. |
+| in_email | VARCHAR(255) | Optional. The user's new email. |
+
+### Return Value
+
+Returns a `success` status (1 for success, 0 for failure) and a `message`.
+
+---
+
 ## `usp_UpdateUserProfile`
 
 This stored procedure updates a user's profile information. It functions like a PATCH operation, only updating the fields for which non-NULL values are provided.
@@ -275,7 +311,6 @@ This procedure accepts parameters for all fields in the `tblUserProfiles` table,
 Returns a `success` status (1 for success, 0 for failure) and a `message`.
 
 ---
-
 ---
 
 ## Master Procedures
@@ -301,6 +336,17 @@ Adds a column to a table if it does not already exist.
     - `in_data_type` (VARCHAR(64)): The data type of the new column.
     - `in_default_value` (VARCHAR(255)): The default value for the column.
     - `in_required` (BOOLEAN): Whether the column is required (NOT NULL).
+
+### `usp_AlterColumn`
+
+Alters the data type, nullability, and default value of a column in a specified table.
+
+- **Parameters:**
+    - `in_table_name` (VARCHAR(64)): The name of the table to alter.
+    - `in_column_name` (VARCHAR(64)): The name of the column to modify.
+    - `in_data_type` (VARCHAR(64)): The new data type (e.g., 'VARCHAR(500)'). NULL to keep existing.
+    - `in_required` (BOOLEAN): TRUE for NOT NULL, FALSE for NULL. NULL to keep existing.
+    - `in_default_value` (VARCHAR(255)): New default value. NULL to keep existing, 'NULL' string to set DEFAULT NULL.
 
 ### `usp_AutoIncrement`
 
