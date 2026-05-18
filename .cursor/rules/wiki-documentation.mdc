@@ -1,0 +1,54 @@
+---
+description: WarrantyBee database wiki documentation standards and sync with schema repo
+alwaysApply: true
+---
+
+# Database Wiki
+
+Docs for **WarrantyBee.Database** — not application code.
+
+## Sync rule
+
+Every schema PR in `WarrantyBee.Database` should have a wiki PR updating:
+
+- `Tables.md` — new/changed columns, constraints, FKs
+- `Stored-Procedures.md` — params, purpose, error signals
+- `Functions.md` — new `ufn_*`
+- `Developer-Setup.md` — only if setup steps change
+
+## Table entry template
+
+```markdown
+# tblName
+
+Brief purpose.
+
+## Columns
+| Column | Data Type | Required | Description |
+...
+
+## Constraints
+...
+
+## Foreign Keys
+...
+```
+
+## Procedure entry template
+
+```markdown
+## usp_Name
+
+**Purpose:** one line  
+**Parameters:** table of in_/out_  
+**Errors:** SIGNAL messages or return codes  
+**Called by:** API repository class (if known)
+```
+
+## Links
+
+Point to `https://github.com/WarrantyBee/WarrantyBee.Database/blob/main/...` for source files.
+
+## Tone
+
+Professional, concise, startup-friendly — no fluff paragraphs.
